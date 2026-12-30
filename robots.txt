@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aliyu-usman-ibrahim.com/sitemap.xml
+Sitemap: https://aliyu-usman-ibrahim-website-qcws.vercel.app/sitemap.xml
